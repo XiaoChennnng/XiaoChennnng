@@ -46,10 +46,10 @@
 
 | 🎯 成就 | 数据 |
 |--------|------|
-| 📦 公开仓库 | 12 |
+| 📦 公开仓库 | 15 |
 | ⭐ 总获得Stars | 10 |
 | 👥 Followers | 1 |
-| 📝 总提交数 | 245 |
+| 📝 总提交数 | 253 |
 | 🔀 Pull Requests | 0 |
 | 🐛 Issues | 0 |
 
@@ -76,11 +76,11 @@ Other         1 hr 26 mins          █▒░░░░░░░░░░░░�
 
 | 项目名称 | 描述 | 语言 | Stars |
 |--------|------|------|-------|
+| [emberwild-survival-game](https://github.com/XiaoChennnng/emberwild-survival-game) | Emberwild: an original browser... | JavaScript | ⭐ 0 |
+| [tiny-checkers-engine](https://github.com/XiaoChennnng/tiny-checkers-engine) | A 4 KB Python checkers engine ... | Python | ⭐ 0 |
+| [rubiks-cube-solver](https://github.com/XiaoChennnng/rubiks-cube-solver) | Two-phase Kociemba solver: col... | TypeScript | ⭐ 0 |
 | [XiaoChennnng](https://github.com/XiaoChennnng/XiaoChennnng) | 暂无描述... | Python | ⭐ 0 |
 | [SA](https://github.com/XiaoChennnng/SA) | 一个面向科研的Agent助手... | TypeScript | ⭐ 0 |
-| [ModbusAgent](https://github.com/XiaoChennnng/ModbusAgent) | 一个由Agent驱动的Modbus设备扫描与控制工具... | Python | ⭐ 0 |
-| [Anvil_CLI](https://github.com/XiaoChennnng/Anvil_CLI) | 一个具备Agent能力的CLI工具... | JavaScript | ⭐ 4 |
-| [SoftCopyRightDocGen](https://github.com/XiaoChennnng/SoftCopyRightDocGen) | 一个能快速整理符合软著要求的源代码整理软件... | Python | ⭐ 3 |
 
 </div>
 <!--END_SECTION:latest-repos-->

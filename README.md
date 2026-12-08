@@ -46,10 +46,10 @@
 
 | 🎯 成就 | 数据 |
 |--------|------|
-| 📦 公开仓库 | 16 |
+| 📦 公开仓库 | 17 |
 | ⭐ 总获得Stars | 10 |
 | 👥 Followers | 1 |
-| 📝 总提交数 | 256 |
+| 📝 总提交数 | 258 |
 | 🔀 Pull Requests | 0 |
 | 🐛 Issues | 0 |
 
@@ -76,11 +76,11 @@ Other         1 hr 26 mins          █▒░░░░░░░░░░░░�
 
 | 项目名称 | 描述 | 语言 | Stars |
 |--------|------|------|-------|
+| [kestrel-park](https://github.com/XiaoChennnng/kestrel-park) | Kestrel Park: an original elev... | JavaScript | ⭐ 0 |
 | [soccer-night-league](https://github.com/XiaoChennnng/soccer-night-league) | Night League: a 7-a-side socce... | JavaScript | ⭐ 0 |
 | [emberwild-survival-game](https://github.com/XiaoChennnng/emberwild-survival-game) | Emberwild: an original browser... | JavaScript | ⭐ 0 |
 | [tiny-checkers-engine](https://github.com/XiaoChennnng/tiny-checkers-engine) | A 4 KB Python checkers engine ... | Python | ⭐ 0 |
 | [rubiks-cube-solver](https://github.com/XiaoChennnng/rubiks-cube-solver) | Two-phase Kociemba solver: col... | TypeScript | ⭐ 0 |
-| [XiaoChennnng](https://github.com/XiaoChennnng/XiaoChennnng) | 暂无描述... | Python | ⭐ 0 |
 
 </div>
 <!--END_SECTION:latest-repos-->

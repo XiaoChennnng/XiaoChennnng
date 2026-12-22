@@ -49,9 +49,9 @@
 | 📦 公开仓库 | 17 |
 | ⭐ 总获得Stars | 10 |
 | 👥 Followers | 1 |
-| 📝 总提交数 | 260 |
+| 📝 总提交数 | 263 |
 | 🔀 Pull Requests | 0 |
-| 🐛 Issues | 0 |
+| 🐛 Issues | 1 |
 
 </div>
 <!--END_SECTION:achievements-->
